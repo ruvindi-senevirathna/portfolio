@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruvindi Senevirathna – IT Undergraduate, Software & Data</title>
+<meta name="description" content="Portfolio of Ruvindi Senevirathna, Year 2 IT undergraduate at SLIIT Kandy: Spring Boot, Java, Python machine learning and IoT projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg1:#eef0fb;--bg2:#e4defa;--ink:#16142a;--mute:#5d5a78;--glass:rgba(255,255,255,.62);--edge:rgba(255,255,255,.9);--line:rgba(110,90,200,.14);--acc:#7c5cf0;--acc2:#4f8cff;--btn:#14122b;--btnt:#fff;--sh:0 10px 40px rgba(90,70,180,.10);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#12111f;--bg2:#1d1838;--ink:#f1effc;--mute:#a9a5c8;--glass:rgba(40,36,70,.55);--edge:rgba(255,255,255,.10);--line:rgba(180,160,255,.16);--acc:#a58cff;--acc2:#7fb0ff;--btn:#f1effc;--btnt:#14122b;--sh:0 10px 40px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg1:#12111f;--bg2:#1d1838;--ink:#f1effc;--mute:#a9a5c8;--glass:rgba(40,36,70,.55);--edge:rgba(255,255,255,.10);--line:rgba(180,160,255,.16);--acc:#a58cff;--acc2:#7fb0ff;--btn:#f1effc;--btnt:#14122b;--sh:0 10px 40px rgba(0,0,0,.35);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font:16px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg1);
+background-image:radial-gradient(900px 500px at 85% -5%,var(--bg2),transparent 60%),radial-gradient(700px 500px at -5% 40%,var(--bg2),transparent 60%);background-attachment:fixed}
+a{color:inherit}.w{max-width:1100px;margin:0 auto;padding:0 20px}
+.g{background:var(--glass);border:1px solid var(--edge);border-radius:28px;box-shadow:var(--sh);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;margin:14px auto 0;max-width:1100px;padding:0 20px}
+nav .g{display:flex;align-items:center;gap:14px;padding:10px 14px;border-radius:999px}
+.logo{font-weight:800;display:flex;align-items:center;gap:10px;text-decoration:none}.logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-style:normal}
+nav ul{display:flex;gap:4px;list-style:none;margin:0 auto;padding:0}nav ul a{display:block;padding:6px 14px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500;color:var(--mute)}nav ul a:hover{background:var(--glass);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;background:var(--btn);color:var(--btnt);border:1px solid transparent}
+.btn.o{background:var(--glass);color:var(--ink);border-color:var(--edge)}.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;padding:52px 48px;margin-top:18px}
+.hero p.k{margin:0 0 6px;color:var(--acc);font-weight:600}h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:0;letter-spacing:-.03em}
+.role{font-size:clamp(22px,3vw,32px);font-weight:700;margin:6px 0 16px;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{max-width:50ch;color:var(--mute);margin:0 0 26px}.row{display:flex;flex-wrap:wrap;gap:12px}
+.art{position:relative;aspect-ratio:1;max-width:340px;margin-left:auto;width:100%}
+.mono{position:absolute;inset:0;border-radius:48% 52% 44% 56%/52% 44% 56% 48%;display:grid;place-items:center;font-size:clamp(90px,14vw,150px);font-weight:800;color:#fff;background:linear-gradient(145deg,#b9a6ff,#7c5cf0 55%,#4f8cff);box-shadow:inset 0 0 40px rgba(255,255,255,.4),var(--sh)}
+.pill{position:absolute;padding:12px 18px;border-radius:20px;font-size:13px;line-height:1.3}.pill b{display:block;font-size:24px}.p1{top:-8px;right:-10px}.p2{bottom:6px;left:-16px}
+section{margin:22px 0;padding:36px 40px}h2{font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}.sub{color:var(--mute);margin:0 0 24px;max-width:62ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.stats div{padding:14px 16px;border-radius:18px;background:var(--glass);border:1px solid var(--line)}.stats b{display:block;font-size:26px}.stats span{font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}.two p{margin:0 0 14px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.c{padding:20px;border-radius:22px;background:var(--glass);border:1px solid var(--line)}.c h3{margin:10px 0 4px;font-size:17px}.c p{margin:0;font-size:14px;color:var(--mute)}
+.ic{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-weight:800;color:#fff}.ic.a{background:linear-gradient(135deg,#ffb86b,#ff8f6b)}.ic.b{background:linear-gradient(135deg,#b39bff,#7c5cf0)}.ic.c2{background:linear-gradient(135deg,#7fb0ff,#4f6df0)}.ic.d{background:linear-gradient(135deg,#6be0d4,#4fb8f0)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;background:var(--glass);border:1px solid var(--line)}
+.tg{display:grid;gap:14px}.tg h3{margin:0 0 8px;font-size:14px;color:var(--mute);font-weight:600}
+.pj{display:grid;grid-template-columns:1fr 1fr;gap:16px}details{border-radius:24px;background:var(--glass);border:1px solid var(--line);overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:22px}summary::-webkit-details-marker{display:none}
+.tag{font-size:12px;font-weight:700;color:var(--acc)}summary h3{margin:4px 0 6px;font-size:20px}summary p{margin:0 0 12px;color:var(--mute);font-size:14px}summary .more{font-size:13px;font-weight:600;color:var(--acc)}
+details[open] .more::after{content:" (hide details)"}details:not([open]) .more::after{content:" (show details)"}
+.body{padding:0 22px 22px;font-size:14px;color:var(--mute)}.body ul{margin:8px 0 14px;padding-left:18px}.body li{margin:4px 0}.body strong{color:var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}.steps .c::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;font-size:13px;font-weight:700}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:34px}.links{display:grid;gap:10px;margin-top:18px}.links a{display:flex;justify-content:space-between;padding:14px 18px;border-radius:18px;background:var(--glass);border:1px solid var(--line);text-decoration:none;font-weight:600}
+form{display:grid;gap:10px}input,textarea{font:inherit;color:var(--ink);padding:13px 16px;border-radius:16px;border:1px solid var(--line);background:var(--glass);width:100%}textarea{min-height:120px;resize:vertical}label{font-size:13px;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 0 40px}
+@media(max-width:900px){.hero,.two,.contact,.pj{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.art{margin:0 auto;max-width:260px}nav ul{display:none}nav .btn{margin-left:auto}.hero,section{padding:28px 22px}}
+@media(max-width:520px){.grid,.steps{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div class="g"><a class="logo" href="#top"><i>R</i>Ruvindi</a>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#work">Projects</a></li><li><a href="#process">How I work</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#contact">Get in touch</a></div></nav>
+<main class="w" id="top">
+<header class="g hero"><div>
+<p class="k">Hello, I’m</p><h1>Ruvindi Senevirathna</h1><div class="role">IT undergraduate building reliable software</div>
+<p class="lead">Year 2 at SLIIT Kandy. I build backend systems in Java and Spring Boot, analyse data with Python, and wire up embedded IoT devices. I like projects where design, testing and teamwork all matter.</p>
+<div class="row"><a class="btn" href="#work">View my projects</a><a class="btn o" href="#contact">Contact me</a></div></div>
+<div class="art"><div class="mono" aria-hidden="true">R</div><div class="g pill p1"><b>6</b>featured projects</div><div class="g pill p2"><b>3</b>core languages<br><small>Java · Python · C++</small></div></div></header>
+
+<section class="g" id="about"><div class="two"><div><h2>Practical, careful, team-minded</h2><p class="sub">Every project below was delivered to a deadline, documented and assessed.</p>
+<div class="stats"><div><b>Year 2</b><span>BSc IT, SLIIT</span></div><div><b>5</b><span>team projects</span></div><div><b>1</b><span>solo build</span></div></div></div>
+<div><p>I study Information Technology at the Sri Lanka Institute of Information Technology, Kandy Campus. My coursework spans software engineering, machine learning, embedded systems, networking and database design.</p>
+<p>In team projects I take ownership of a clear module, such as inventory management in a Scrum-run Spring Boot system or outlier handling in a machine learning pipeline, and make sure it works with everyone else’s code.</p></div></div></section>
+
+<section class="g" id="skills"><h2>What I work on</h2><p class="sub">Four areas where I have shipped something real.</p>
+<div class="grid"><div class="c"><div class="ic a">B</div><h3>Backend development</h3><p>REST APIs, JPA, role-based security and relational schemas.</p></div>
+<div class="c"><div class="ic b">D</div><h3>Data and machine learning</h3><p>Cleaning, encoding, outlier handling and feature analysis.</p></div>
+<div class="c"><div class="ic c2">I</div><h3>Embedded and IoT</h3><p>ESP32 hardware, sensors and a cloud database.</p></div>
+<div class="c"><div class="ic d">N</div><h3>Networking and design</h3><p>Structured cabling, switching and cost estimates.</p></div></div>
+<div class="tg" style="margin-top:26px"><div><h3>Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C++ (Arduino)</span><span class="chip">JavaScript</span><span class="chip">HTML / CSS</span></div></div>
+<div><h3>Frameworks and tools</h3><div class="chips"><span class="chip">Spring Boot</span><span class="chip">Spring Security</span><span class="chip">JSP / Servlets</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">Jupyter</span><span class="chip">SQL Server</span><span class="chip">Firebase</span><span class="chip">Maven</span><span class="chip">Git / GitHub</span><span class="chip">draw.io (UML, EER)</span><span class="chip">Scrum</span></div></div></div></section>
+
+<section class="g" id="work"><h2>Selected projects</h2><p class="sub">Open a card for my role, what I built and the tools used.</p>
+<div class="pj">
+<details open><summary><span class="tag">Software engineering · Group of 6</span><h3>Textile &amp; Garment Management System</h3><p>One Spring Boot application covering suppliers, inventory, orders, production, HR and reports, delivered over four Scrum sprints.</p><span class="more">Details</span></summary>
+<div class="body"><strong>My module: Inventory management</strong><ul><li>Stock-in and stock-out movements, with over-draw protection that rejects a stock-out larger than the quantity on hand.</li><li>Low-stock alerts, search and filter by SKU and category, soft delete for damaged or obsolete records, and CSV stock export.</li><li>Shared with Sales and Production through one inventory service, so orders and work orders stay consistent.</li></ul>
+<div class="chips"><span class="chip">Java 17</span><span class="chip">Spring Boot 3.2</span><span class="chip">Spring Security</span><span class="chip">SQL Server</span><span class="chip">REST</span><span class="chip">Maven</span></div><p><a href="https://github.com/ruvindi-senevirathna/tgms">View source on GitHub</a></p></div></details>
+<details><summary><span class="tag">Machine learning · Group of 6</span><h3>Heart Disease Risk Prediction</h3><p>A preprocessing pipeline and six-model comparison. The first dataset gave no usable signal; on a second clinical dataset my SVM reached 89% accuracy.</p><span class="more">Details</span></summary>
+<div class="body"><ul><li><strong>Honest result:</strong> on the assigned 10,000-record dataset, all six models stayed at the 78–80% majority-class baseline (AUC about 0.5), so I repeated the study on a 918-record clinical dataset.</li><li><strong>My SVM:</strong> five variants tuned with GridSearchCV and 5-fold cross-validation. Test accuracy 89.1%, recall 0.93 and F1 0.905, the highest recall and F1 of the team’s six models.</li><li><strong>Preprocessing:</strong> IQR outlier capping on nine clinical columns, capped rather than dropped because extreme readings often reflect high-risk patients.</li></ul>
+<div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">Jupyter</span><span class="chip">seaborn</span></div><p><a href="https://github.com/ruvindi-senevirathna/heart-disease-risk-prediction">View source on GitHub</a></p></div></details>
+<details><summary><span class="tag">Embedded systems · Individual</span><h3>Cozmos: IoT Solar System Learner</h3><p>An interactive physical model that shows planet data on an OLED display, pulled live from the cloud.</p><span class="more">Details</span></summary>
+<div class="body"><ul><li>Planets are chosen with push-buttons or the Blynk mobile app, and data comes from Firebase Realtime Database.</li><li>A PIR sensor and colour-coded LEDs automate the visual feedback.</li><li>Built with the Waterfall method as six modules, then tested at unit, integration, system and acceptance level.</li></ul>
+<div class="chips"><span class="chip">ESP32</span><span class="chip">C++ / Arduino</span><span class="chip">Firebase</span><span class="chip">Blynk</span><span class="chip">OLED / PIR</span></div><p><a href="https://github.com/ruvindi-senevirathna/cozmos-iot-solar-system">View source on GitHub</a></p></div></details>
+<details><summary><span class="tag">Object-oriented programming · Group of 6</span><h3>Noah. Studio Booking System</h3><p>A web app for booking event photography and videography, with a client site and an admin dashboard.</p><span class="more">Details</span></summary>
+<div class="body"><strong>My module: User management</strong><ul><li>Abstract class hierarchies for users, payments, packages and reviews, using encapsulation, inheritance, abstraction and polymorphism.</li><li>File-based persistence through a shared FileHandler utility.</li></ul>
+<div class="chips"><span class="chip">Java</span><span class="chip">JSP</span><span class="chip">Servlets</span><span class="chip">Apache Tomcat</span></div><p><a href="https://github.com/ruvindi-senevirathna/noah-studio">View source on GitHub</a></p></div></details>
+<details><summary><span class="tag">Networking · Group of 6</span><h3>Company Network Infrastructure</h3><p>A physical network design for a three-storey office, with a full cost estimate.</p><span class="more">Details</span></summary>
+<div class="body"><ul><li>Passive layer: CAT6 UTP, fibre uplinks, patch panels and equipment racks on every floor.</li><li>Active layer: switches, Wi-Fi 6 access points and a UPS for the server rack.</li><li>Costed in detail at LKR 23,256,824, sized for 30+ wired devices and 32+ wireless clients.</li></ul><p><a href="https://github.com/ruvindi-senevirathna/network-infrastructure-design">View source on GitHub</a></p></div></details>
+<details><summary><span class="tag">Research · Group of 6</span><h3>YouTube Tutorials and Learning to Code</h3><p>A survey study of how IT undergraduates use video tutorials.</p><span class="more">Details</span></summary>
+<div class="body"><ul><li>Quantitative design with an online questionnaire answered by 45 students.</li><li>Found that most students see YouTube as a useful supplement, with reliability and lack of interaction as the main challenges.</li></ul></div></details>
+</div></section>
+
+<section class="g" id="process"><h2>How I work</h2><p class="sub">The same steps run through my projects, from Scrum sprints to Waterfall hardware builds.</p>
+<div class="steps"><div class="c"><h3>Understand</h3><p>Write requirements and user roles.</p></div><div class="c"><h3>Design</h3><p>Model with EER and UML before coding.</p></div><div class="c"><h3>Build</h3><p>Own one module and integrate early.</p></div><div class="c"><h3>Test</h3><p>Check each unit, then the whole system.</p></div><div class="c"><h3>Document</h3><p>Write reports and READMEs others can follow.</p></div></div></section>
+
+<section class="g" id="contact"><div class="contact"><div><h2>Let’s talk</h2><p class="sub">Open to internships, graduate roles and project collaboration.</p>
+<div class="links"><a href="mailto:ruvisenevirathna91@gmail.com">Email <span>ruvisenevirathna91@gmail.com</span></a><a href="https://www.linkedin.com/in/ruvindi-senevirathna-05b035351">LinkedIn <span>Connect</span></a><a href="https://github.com/ruvindi-senevirathna">GitHub <span>@ruvindi-senevirathna</span></a></div></div>
+<form action="mailto:ruvisenevirathna91@gmail.com" method="post" enctype="text/plain"><label for="n">Your name</label><input id="n" name="name" autocomplete="name"><label for="e">Your email</label><input id="e" name="email" type="email" autocomplete="email"><label for="m">Message</label><textarea id="m" name="message"></textarea><button class="btn" type="submit">Send message</button></form></div></section>
+</main><footer>© 2026 Ruvindi Senevirathna · SLIIT Kandy Campus</footer>
+</body></html>
